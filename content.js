@@ -1,16 +1,16 @@
 // 只需修改这里，网站会自动更新。文字请保留引号和逗号。
 const portfolio = {
-  name: "程鑫年",
-  shortName: "CXN",
-  initials: "CXN",
+  name: "周达远",
+  shortName: "ZDY",
+  initials: "ZDY",
   title: "Python 开发与数据采集",
   summary: "用代码把开放数据变成可理解的信息。我专注网页采集、数据清洗与自动化流程。",
-  status: "持续充电中",
-  location: "中国 · 北京",
-  email: "kaiyang@example.com",
-  github: "https://github.com/kaiyang-teacher",
-  csdn: "https://www.csdn.net/",
-  gitee: "https://gitee.com/",
+  status: "无限进步~~",
+  location: "中国 · 武汉",
+  email: "3344792923@qq.com",
+  github: "",
+  csdn: "https://blog.csdn.net/dayuan_ydso?spm=1000.2115.3001.5343",
+  gitee: "https://gitee.com/dayuan18",
   resumeUrl: "",
   studyHours: "180+",
   skillCount: "06",
@@ -35,6 +35,8 @@ const portfolio = {
     { category: "crawler", number: "16", title: "贝壳二手房数据采集", description: "爬虫采集贝壳二手房数据，保存Excel文件", tags: ["requests", "xpath","反爬策略"], link: "Portfolio/贝壳二手房/index.html", accent: "mint", bgImage: "Portfolio/bgimgs/贝壳二手房.png"},
     { category: "analysis", number: "17", title: "csv自动化大屏", description: "csv数据可视化大屏，支持数据筛选、图表切换。", tags: ["pandas", "pyecharts","Excel"], link: "Portfolio/csv自动化大屏/CSV自动大屏.html", accent: "coral", bgImage: "Portfolio/bgimgs/数据大屏.png"},
     { category: "creative", number: "18", title: "炫酷项目展示", description: "AIGC技术项目展示，展示AIGC技术项目，包括但不限于AI绘画、AI写作、AI编程等。", tags: ["AIGC", "提示词","python"], link: "Portfolio/炫酷项目展示.html", accent: "coral", bgImage: "Portfolio/bgimgs/AIGC.png"},
-     { category: "creative", number: "19", title: "刘亦菲final", description: "刘亦菲是开阳心中最完美的女神", tags: ["beautiful", "lovely","pretty"], link: "Portfolio/刘亦菲.html", accent: "coral", bgImage: "Portfolio/bgimgs/刘亦菲.jpg"}
+    { category: "creative", number: "19", title: "刘亦菲final", description: "刘亦菲是开阳心中最完美的女神", tags: ["beautiful", "lovely","pretty"], link: "Portfolio/刘亦菲.html", accent: "coral", bgImage: "Portfolio/bgimgs/刘亦菲.jpg"},
+    { category: "automation", number: "20", title: "铁路12306抢票", description: "这是实现自动化抢票python脚本", tags: ["高效", "快捷","低风险"], link: "Portfolio/源码查看.html", accent: "coral", bgImage: "Portfolio/bgimgs/铁路12306.jpg"}
   ]
 };
+
